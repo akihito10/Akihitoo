@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#111;
+color:#fff;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+header h1{
+font-size:24px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+
+nav a:hover{
+color:#00bcd4;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px 10%;
+flex-wrap:wrap;
+background:#fff;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.hero-text p{
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+background:#00bcd4;
+color:#fff;
+padding:10px 20px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.hero-img{
+width:200px;
+height:200px;
+border-radius:50%;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:14px;
+color:#666;
+}
+
+section{
+padding:60px 10%;
+}
+
+section h2{
+margin-bottom:20px;
+font-size:28px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:15px;
+}
+
+.skill{
+background:#fff;
+padding:15px;
+text-align:center;
+border-radius:6px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.timeline{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+border-radius:6px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project{
+background:#fff;
+padding:20px;
+border-radius:6px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact{
+text-align:center;
+}
+
+.socials a{
+margin:0 10px;
+text-decoration:none;
+color:#00bcd4;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:#fff;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+gap:30px;
+}
+
+.hero-text h2{
+font-size:26px;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+nav a{
+margin:0 10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Your Name</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h2>Hello, I'm Your Name</h2>
+<p>A passionate creator, developer, or freelancer. This is a short introduction about you and what you do.</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+
+<div class="hero-img">
+Photo
+</div>
+
+</section>
+
+<section id="about">
+<h2>About</h2>
+<p>
+Write a short professional bio here. Explain your background, interests, and what you are working on.
+This section is based on your resume summary.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Design</div>
+<div class="skill">Freelancing</div>
+<div class="skill">Content Creation</div>
+
+</div>
+
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>Job / Role Title</h3>
+<p>Company Name • Year</p>
+<p>Describe what you did and what skills you used.</p>
+</div>
+
+<div class="card">
+<h3>Another Role</h3>
+<p>Company Name • Year</p>
+<p>Explain your responsibilities and achievements.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Project Title</h3>
+<p>Short description of your project.</p>
+<a href="#">View Project</a>
+</div>
+
+<div class="project">
+<h3>Project Title</h3>
+<p>Short description of your project.</p>
+<a href="#">View Project</a>
+</div>
+
+<div class="project">
+<h3>Project Title</h3>
+<p>Short description of your project.</p>
+<a href="#">View Project</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+
+<p>Email: your@email.com</p>
+
+<div class="socials">
+<a href="#">LinkedIn</a>
+<a href="#">GitHub</a>
+<a href="#">Twitter</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Your Name | Portfolio</p>
+</footer>
+
+</body>
+</html>
